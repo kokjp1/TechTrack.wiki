@@ -1,7 +1,7 @@
 ## 👀 Overview
 - [🏠 Home](Home)
 
-## 🎨 Design
+## 🎨 Design & Concept
 - [🧠 Concept](Concept)
 
 ## ⚙️ Code
