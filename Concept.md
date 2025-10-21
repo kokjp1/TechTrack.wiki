@@ -1,12 +1,12 @@
-### waar ik aan dacht voor mijn project:
+## waar ik aan dacht voor mijn project:
 
 - In het midden een vinyl plaat die half afgesneden is zodat hij minimalistisch eruit ziet. Die vinyl plaat staat stil, maar begint met spelen zodra de gebruiker iets afspeelt op spotify zelf (live sync). Deze hele vinyl plaat is eigenlijk meer een esthetiek itempje dan iets waardevols. Het is de visuele esthetieke epitoom van de dataVISUALISATIE. Deze vinyl player zal ook play pause next controls hebben (indien mogelijk met de API). verder zal er iets van een gradient of glow achter de vinyl plaat zitten op basis van de kleur van de album cover in het midden van de VinylPlaat
 
-### waar ik verder aan dacht wat betreft echte data was:
+## waar ik verder aan dacht wat betreft echte data was:
 
 - Je ziet informatie over de track die je op dit moment luistert en dsu op de vinyl plaat staat. Ik weet nog niet wat voor informatie over de track beschikbaar is. Ik hoop op iets van een backstory over het liedje, wat info over de artiest, wat de ranking van spotify is, hoeveel luisteraars, dansbaarheid score en weet ik t wat allemaal. Ik moet nog even goed kijken wat de spotify API allemaal aanbied. Voor nu is dit een beetje wat ik in mn hoofd heb. Afhangend van hoe snel en soepel dit gaat zal ik het natuurlijk verder uitbreiden maar om te beginnen is dit mijn idee.
 
-### Koppeling Spotify ↔ D3 ↔ Visuele Feature
+## Koppeling Spotify ↔ D3 ↔ Visuele Feature
 
 * Laten genereren door ChatGPT aan de hand van mijn eigen concept briefing 
 
