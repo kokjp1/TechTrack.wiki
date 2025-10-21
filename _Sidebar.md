@@ -6,7 +6,7 @@
 
 ## ⚙️ Data & API
 * [💻 D3 Endpoints](D3-API-Endpoints)
-* [🎧 Spotify Endpoints](Spotify API Endpoints)
+* [🎧 Spotify Endpoints](Spotify-API-Endpoints)
 
 ## 📄 Technical Layout
 * [✅ MVP](mvp)
