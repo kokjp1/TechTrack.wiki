@@ -1,8 +1,8 @@
-## 🧩 Overview
+## 👀 Overview
 - [🏠 Home](Home)
 
-## 🧙 Design
-- [👥 Background games redeemer](#)
+## 🎨 Design
+- [🧠 Concept](Concept)
 
-## 🧠 Code
+## ⚙️ Code
 - [💻 Command-line arguments](#)
