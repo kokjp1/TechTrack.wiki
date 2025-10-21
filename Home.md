@@ -1,7 +1,4 @@
 # 🎶 Vinyl Insights
-
-> *Where music meets data.*
-
 ---
 
 ## 📀 Over het project
