@@ -52,7 +52,7 @@ Waar traditionele visualisaties vaak puur informatief zijn, richt Vinyl Insights
 
 ## 👤 Auteur
 **James Kok**  
-Front-end / data-visualisatie designer  
+Information Design Tech Track | 25-26
 [GitHub ↗](https://github.com/kokjp1)
 
 ---
