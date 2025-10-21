@@ -1,5 +1,3 @@
-# Concept (vakantiewerk)
-
 ### waar ik aan dacht voor mijn project:
 
 - In het midden een vinyl plaat die half afgesneden is zodat hij minimalistisch eruit ziet. Die vinyl plaat staat stil, maar begint met spelen zodra de gebruiker iets afspeelt op spotify zelf (live sync). Deze hele vinyl plaat is eigenlijk meer een esthetiek itempje dan iets waardevols. Het is de visuele esthetieke epitoom van de dataVISUALISATIE. Deze vinyl player zal ook play pause next controls hebben (indien mogelijk met de API). verder zal er iets van een gradient of glow achter de vinyl plaat zitten op basis van de kleur van de album cover in het midden van de VinylPlaat
