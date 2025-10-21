@@ -10,4 +10,6 @@
 
 * d3-shape – vormen zoals arcs of lijnen voor extra grafieken
 
+---
+
 https://d3js.org/api
