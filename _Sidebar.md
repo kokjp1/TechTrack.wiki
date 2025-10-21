@@ -6,7 +6,7 @@
 
 ## ⚙️ Code
 ### API
-- [💻 D3 Endpoints](D3Endpoints)
-- [🎧 Spotify Endpoints](SpotifyEndpoints)
+> [💻 D3 Endpoints](D3Endpoints)
+> [🎧 Spotify Endpoints](SpotifyEndpoints)
 ### Snippets
-- [🧀 Code Snippets](Snippets)
+> [🧀 Code Snippets](Snippets)
