@@ -54,8 +54,3 @@ Waar traditionele visualisaties vaak puur informatief zijn, richt Vinyl Insights
 **James Kok**  
 Information Design Tech Track | 25-26
 [GitHub ↗](https://github.com/kokjp1)
-
----
-
-### 📄 Footer
-*Vinyl Insights — An exploration of data, rhythm, and visual harmony.*
