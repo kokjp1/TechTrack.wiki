@@ -9,8 +9,8 @@
 * [🎧 Spotify Endpoints](SpotifyEndpoints)
 
 ## 📄 Technical Layout
-* [MVP](mvp)
-* [Roadmap]()
+* [✅ MVP](mvp)
+* [🗺️ Roadmap](roadmap)
 
 ## 🟨 CMD 
 * [⚫Competentie 1](competentie1)
@@ -19,4 +19,4 @@
 * [⚫Competentie 4](competentie4)
 
 ## 🔗 Sources
-* [Refs](refs)
+* [🖇️ Refs](refs)
