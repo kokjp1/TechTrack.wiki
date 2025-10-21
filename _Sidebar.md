@@ -1,5 +1,5 @@
 ## 🧩 Overview
-- [🏠 Home](https://github.com/kokjp1/TechTrack/wiki)
+- [🏠 Home](Home)
 
 ## 🧙 Design
 - [👥 Background games redeemer](#)
