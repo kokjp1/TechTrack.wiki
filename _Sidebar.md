@@ -5,4 +5,5 @@
 - [🧠 Concept](Concept)
 
 ## ⚙️ Code
-- [💻 Command-line arguments](#)
+- [💻 D3 Endpoints](D3Endpoints)
+- [🎧 Spotify Endpoints](SpotifyEndpoints)
