@@ -4,9 +4,19 @@
 ## 🎨 Design & Concept
 - [🧠 Concept](Concept)
 
-## ⚙️ Code
-### API
+## ⚙️ Data & API
 * [💻 D3 Endpoints](D3Endpoints)
 * [🎧 Spotify Endpoints](SpotifyEndpoints)
-### Snippets
-* [🧀 Code Snippets](Snippets)
+
+## 📄 Technical Layout
+* [MVP](mvp)
+* [Roadmap]()
+
+## 🟨 CMD 
+* [⚫Competentie 1](competentie1)
+* [⚫Competentie 2](competentie2)
+* [⚫Competentie 3](competentie3)
+* [⚫Competentie 4](competentie4)
+
+## 🔗 Sources
+* [Refs](refs)
