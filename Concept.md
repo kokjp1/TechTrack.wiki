@@ -18,7 +18,7 @@
 | `item.popularity` (via `currently-playing` of `/tracks/{id}`) | `d3-scaleLinear` + `d3-selection` | **Grootte** vinyl schaalt subtiel met popularity |
 | **N.v.t.** (algemene data-vis slots, later invulbaar) | `d3-shape` (*bv.* `arc`, `lineRadial`) | **Overige grafieken** (radar/boog, optioneel) |
 
-### Bronnen:
+## Bronnen:
 
 https://d3js.org/api
 
