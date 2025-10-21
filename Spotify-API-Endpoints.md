@@ -7,3 +7,6 @@
 * /tracks/{id} – extra details (populariteit, audio features, enz.)
 
 * /audio-features/{id} – dansbaarheid, energie, tempo, etc. (optioneel)
+
+https://developer.spotify.com/documentation/web-api
+https://developer.spotify.com/documentation/web-playback-sdk
