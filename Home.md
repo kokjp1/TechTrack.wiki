@@ -1,4 +1,7 @@
 # 🎶 Sonora
+
+![Sonora Cover Image](wiki/sonoracover.jpg)
+
 ---
 
 ## 📀 Wat is het?
