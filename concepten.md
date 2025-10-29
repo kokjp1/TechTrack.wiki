@@ -27,10 +27,10 @@ Het voordeel aan de Spotify API is dat de data vrijwel 100% betrouwbaar is. Je k
 
 Het nadeel van de API is echter ook groot. Spotify is namelijk recentelijk (sinds een jaar +/-) bezig met hun API veiligheidsmaatregelen drastisch op te schroeven. Hierdoor is de [interessantste API endpoint](https://developer.spotify.com/documentation/web-api/reference/get-audio-features) gewoon niet meer beschikbaar. Helaas was ik bijna klaar met mijn hele concept uitschrijven en finaliseren toen ik hier achter kwam. 
 
-Een ander heel groot nadeel is dat de Spotify API Authorization nu **veel** ingewikkelder is geworden. Vroeger kon je gewoon met een "implicit grant" (links) toestemming geven/inloggen. Nu moet het via een "PKCE Authorization Flow" (rechts)
+Een ander heel groot nadeel is dat de Spotify API Authorization nu **veel** ingewikkelder is geworden. Vroeger kon je gewoon met een "implicit grant" (**links**) toestemming geven/inloggen. Nu moet het via een "PKCE Authorization Flow" (**rechts**)
 
-<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-implicit-grant.png" width="50%">
-<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-code-flow.png" width="50%">
+<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-implicit-grant.png" width="40%">
+<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-code-flow.png" width="40%">
 
 Tot slot heeft spotify nu ook ervoor gezorgd dat je "app" permanent in developer modus zit, tenzij je een groot bedrijf bent en aantoonbaar >= 250.000 gebruikers gaat krijgen. Dit houdt in dat je mensen die je app willen gebruiken/testen moet whitelisten via het developer portal. Voor dit project opzich geen probleem (eenmalig docenten/testers toevoegen in de whitelist, alleen email nodig).
  
