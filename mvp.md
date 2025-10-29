@@ -1,7 +1,7 @@
 # 🎧 Sonora – MVP
 
 ## 🧩 Spotify integratie
-- [ ] Gebruiker authenticeren via **Spotify PKCE-flow**
+- [ ] Gebruiker authenticeren via **Spotify [PKCE-flow](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow)**
 - [ ] Huidige track ophalen via `/me/player/currently-playing`
 - [ ] Data beschikbaar maken in real-time (track wissel = update)
 
