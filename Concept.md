@@ -1,34 +1,82 @@
-## waar ik aan dacht voor mijn project:
+# Concept (vakantiewerk)
 
-- In het midden een vinyl plaat die half afgesneden is zodat hij minimalistisch eruit ziet. Die vinyl plaat staat stil, maar begint met spelen zodra de gebruiker iets afspeelt op spotify zelf (live sync). Deze hele vinyl plaat is eigenlijk meer een esthetiek itempje dan iets waardevols. Het is de visuele esthetieke epitoom van de dataVISUALISATIE. Deze vinyl player zal ook play pause next controls hebben (indien mogelijk met de API). verder zal er iets van een gradient of glow achter de vinyl plaat zitten op basis van de kleur van de album cover in het midden van de VinylPlaat
+# Waar ik aan dacht voor mijn project
 
-## waar ik verder aan dacht wat betreft echte data was:
+In het midden van de visualisatie staat een vinylplaat die half afgesneden is, zodat het geheel er minimalistisch uitziet en het lijkt alsof de vinyl uit de cover komt
 
-- Je ziet informatie over de track die je op dit moment luistert en dsu op de vinyl plaat staat. Ik weet nog niet wat voor informatie over de track beschikbaar is. Ik hoop op iets van een backstory over het liedje, wat info over de artiest, wat de ranking van spotify is, hoeveel luisteraars, dansbaarheid score en weet ik t wat allemaal. Ik moet nog even goed kijken wat de spotify API allemaal aanbied. Voor nu is dit een beetje wat ik in mn hoofd heb. Afhangend van hoe snel en soepel dit gaat zal ik het natuurlijk verder uitbreiden maar om te beginnen is dit mijn idee.
+De vinylplaat staat stil, maar begint met ronddraaien zodra de gebruiker iets afspeelt op Spotify (live sync).
 
-## Koppeling Spotify ↔ D3 ↔ Visuele Feature
+Deze hele visuele metafoor om t zo te zeggen is een vinyl die draait op basis van allerlei data m.b.t. het huidige afspelende liedje en de artiest/het album
 
-* Laten genereren door ChatGPT aan de hand van mijn eigen concept briefing 
+De vinyl fungeert als centraal object dat kenmerken/stats/feitjes omzet naar een visuele “custom” vinylplaat. Hierdoor krijg je eigenlijk gewoon een custom vinyl plaat voor elk liedje dat je luistert. (op basis van data van het liedje/artiest/album)
 
-| Spotify API (veld/endpoint) | D3 endpoint | Visuele feature / actie |
+- **Grootte van de plaat** = Popularity score van het nummer (realtime)
+- **Rotatiesnelheid** = Duration (lengte van de track of waarde van de populariteit)
+    
+    → Sneller draaien = populairder, of sneller draaien = korter
+    
+- **Aantal groeven** = Release year → ouder = meer groeven
+- **Kleur & glow** = Visuele identiteit van de albumcover, gextraheerd via `node-vibrant`
+- **Genreverdeling** (ambitieus..) = De vinyl visueel opdelen in segmenten per genre van de artiest
+
+Door deze koppeling ontstaat een abstract maar herkenbaar beeld van hoe een liedje “voelt” en wat de kenmerken ervan zijn op basis van Spotify-data met een custom vinyl plaat.
+
+---
+
+## Waar ik verder aan dacht bij de data
+
+Ik zet informatie over de track die op dat moment speelt om naar een custom vinylplaat.
+
+De visualisatie blijft in sync met Spotify: telkens wanneer het nummer wisselt, wordt de plaat opnieuw gegenereerd.
+
+---
+
+## Koppeling Spotify ↔ D3 ↔ Visuele feature
+
+| D3 Functie | Visuele feature / actie | Spotify data |
 | --- | --- | --- |
-| **N.v.t.** (geen API nodig) | `d3-selection` | **Vinyl tekenen** als SVG (halve plaat) |
-| `/me/player` of `/me/player/currently-playing` → `is_playing`, `progress_ms`, `item.duration_ms` | `d3-timer` *(of)* `d3-transition` | **Animatie**: plaat draait bij play, stopt bij pause; progress kan mee bewegen |
-| `item.album.images[0].url` (zelfde endpoint als boven) | `d3-interpolateRgb`, `d3-color` | **Glow**: kleur/gradient uit albumcover |
-| `item.popularity` (via `currently-playing` of `/tracks/{id}`) | `d3-scaleLinear` + `d3-selection` | **Grootte** vinyl schaalt subtiel met popularity |
-| **N.v.t.** (algemene data-vis slots, later invulbaar) | `d3-shape` (*bv.* `arc`, `lineRadial`) | **Overige grafieken** (radar/boog, optioneel) |
+| `d3.scale` | Grootte van de vinylplaat | Popularity score (of duration) |
+| `d3.transition` / `d3.rotate` / `d3.timer` | Rotatiesnelheid van de vinylplaat | Duration (of populariteit) |
+| `d3.arc` | Hoeveelheid groeven in de plaat | Release year (ouder = meer groeven) |
+| (ambitieusz) `d3.pie` / `d3.scaleOrdinal` | Vinyl visueel opdelen in genres | Genres van de artiest of track |
 
-## name contenders:
+Daarnaast gebruik ik de dominante kleur van de albumcover (met `node-vibrant`) om een glow-effect achter de vinyl te genereren.
 
-* Orbitune
-* Spectra
-* Sonora
+Die glow groeit of krimpt afhankelijk van de gekozen Spotify-variabele.
 
+**Mogelijke datakoppelingen voor de glow**
 
-## Bronnen:
+- **Aantal volgers van de artiest**
+→ vertaald via `d3.scaleLinear()` zodat grote verschillen (200.000 vs 4.000.000 volgers) visueel bruikbaar blijven, misschien moet ik zelfs kijken wat d3 met logaritmische scales kan
+- **Popularity score van de artiest**
+→ Ook leuk om de popularity score van de artiest te zien in combinatie met (of t.o.v.) de track popularity score
+- (of mogelijk) **volume van de speler**
 
-https://d3js.org/api
+---
 
-https://developer.spotify.com/documentation/web-api
+## Interactie en storytelling
 
-https://developer.spotify.com/documentation/web-playback-sdk
+De visualisatie is niet bedoeld als dashboard, maar als data story.
+
+- Hover over genre-segmenten toont de naam van het genre (idealiter)
+- Tooltip kan extra context geven (bijv. releasejaar of popularitytscore)
+- Het geheel vormt één dynamisch, uitlegbaar beeld in plaats van losse data punten
+
+Idealiter zorg ik er ook nog voor dat onderaan de visualisatie / player information een soort mini verhaaltje komt over de track met {svelte variabelen} zodat je de data ook in een textuele vorm kan lezen door te scrollen als je het zou willen.  
+
+---
+
+## Concept design
+
+![Vinyl mockup concept](MacBook_Pro_16__-_1.jpg)
+
+Mockup van de interface. De afbeelding is alleen een design de echte visualisatie zal dynamisch
+
+---
+
+## Bronnen
+
+- https://d3js.org/api
+- https://developer.spotify.com/documentation/web-api
+- https://github.com/Vibrant-Colors/node-vibrant
+- https://chatgpt.com/ (ondersteuning bij conceptverduidelijking)
