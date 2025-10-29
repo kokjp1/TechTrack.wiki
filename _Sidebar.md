@@ -1,16 +1,18 @@
 ## 👀 Overview
 - [🏠 Home](Home)
 
-## 🎨 Design & Concept
+## 💭 Design & Concept
+- [🎨 Stylesheet](stylesheet)
+- [🤔 Concepten](concepten)
 - [🧠 Concept](Concept)
 
 ## ⚙️ Data & API
 * [💻 D3 Endpoints](D3-API-Endpoints)
 * [🎧 Spotify Endpoints](Spotify-API-Endpoints)
 
-## 📄 Technical Layout
+## 📄 Technical Research
 * [✅ MVP](mvp)
-* [🗺️ Roadmap](roadmap)
+* [🔎 Research](research)
 
 ## 🟨 CMD 
 * [⚫Competentie 1](competentie1)
