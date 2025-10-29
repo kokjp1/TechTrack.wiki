@@ -1,6 +1,6 @@
 # 🎶 Sonora
 
-![Sonora Cover Image](sonoracover.jpg)
+![Sonora Cover](https://github.com/kokjp1/TechTrack/raw/main/wiki/sonoracover.jpg)
 
 ---
 
