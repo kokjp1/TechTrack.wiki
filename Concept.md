@@ -1,6 +1,6 @@
-# Concept (vakantiewerk)
+# Finalised Concept
 
-# Waar ik aan dacht voor mijn project
+# ✍️ Waar ik aan dacht voor mijn project
 
 In het midden van de visualisatie staat een vinylplaat die half afgesneden is, zodat het geheel er minimalistisch uitziet en het lijkt alsof de vinyl uit de cover komt
 
@@ -23,7 +23,7 @@ Door deze koppeling ontstaat een abstract maar herkenbaar beeld van hoe een lied
 
 ---
 
-## Waar ik verder aan dacht bij de data
+## 📋 Waar ik verder aan dacht bij de data
 
 Ik zet informatie over de track die op dat moment speelt om naar een custom vinylplaat.
 
@@ -31,7 +31,7 @@ De visualisatie blijft in sync met Spotify: telkens wanneer het nummer wisselt, 
 
 ---
 
-## Koppeling Spotify ↔ D3 ↔ Visuele feature
+## 🌐 Koppeling Spotify ↔ D3 ↔ Visuele feature
 
 | D3 Functie | Visuele feature / actie | Spotify data |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Daarnaast gebruik ik de dominante kleur van de albumcover (met `node-vibrant`) o
 
 Die glow groeit of krimpt afhankelijk van de gekozen Spotify-variabele.
 
-**Mogelijke datakoppelingen voor de glow**
+**🔦 Mogelijke datakoppelingen voor de glow**
 
 - **Aantal volgers van de artiest**
 → vertaald via `d3.scaleLinear()` zodat grote verschillen (200.000 vs 4.000.000 volgers) visueel bruikbaar blijven, misschien moet ik zelfs kijken wat d3 met logaritmische scales kan
@@ -54,7 +54,7 @@ Die glow groeit of krimpt afhankelijk van de gekozen Spotify-variabele.
 
 ---
 
-## Interactie en storytelling
+## 📖 Interactie en storytelling
 
 De visualisatie is niet bedoeld als dashboard, maar als data story.
 
@@ -66,7 +66,7 @@ Idealiter zorg ik er ook nog voor dat onderaan de visualisatie / player informat
 
 ---
 
-## Concept design
+## 🖼️ Concept design
 
 ![Vinyl mockup concept](MacBook_Pro_16__-_1.jpg)
 
@@ -74,7 +74,7 @@ Mockup van de interface. De afbeelding is alleen een design de echte visualisati
 
 ---
 
-## Bronnen
+## 🔗 Bronnen
 
 - https://d3js.org/api
 - https://developer.spotify.com/documentation/web-api
