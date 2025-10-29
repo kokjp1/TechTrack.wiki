@@ -1,6 +1,6 @@
 # 🎶 Sonora
 
-![Sonora Cover Image](wiki/sonoracover.jpg)
+![Sonora Cover Image](sonoracover.jpg)
 
 ---
 
