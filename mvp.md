@@ -14,7 +14,6 @@
 
 ## 🌈 Kleur en sfeer
 - [ ] Albumcoverkleur extraheren met **node-vibrant**
-- [ ] Glow / gradient-achtergrond genereren met **d3-interpolateRgb**
 - [ ] Intensiteit van glow koppelen aan `artist.popularity` of `followers.total`
 
 ## 🧠 Data storytelling
