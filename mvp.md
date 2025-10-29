@@ -19,17 +19,15 @@
 ## 🧠 Data storytelling
 - [ ] Mini-infobox met trackinformatie (titel, artiest, album, releasejaar, popularity)
 - [ ] Tooltip bij hover over vinyl (bijv. genre of extra info)
-- [ ] Tekstuele uitleiding onderaan (song facts via Svelte-variabelen)
 
 ## 🛠️ Architectuur / technische basis
 - [ ] Spotify API ↔ D3-koppeling in Svelte (live reactive)
-- [ ] Data-object normaliseren (alle variabelen bruikbaar maken in D3)
 - [ ] Fallback-state bij geen actieve Spotify-track
 
 ## 🎨 Design & interactie
 - [ ] Minimalistische interface met centrale vinyl
 - [ ] Responsief gedrag (desktop eerst)
-- [ ] Subtiele animatie-overgangen met D3-transitions
+- [ ] Subtiele animatie-overgangen met D3-transitions of CSS transitions
 
 ## 🧾 Testing / MVP-criteria
 - [ ] Vinyl draait realtime mee met Spotify-play/pause
