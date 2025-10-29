@@ -29,8 +29,8 @@ Het nadeel van de API is echter ook groot. Spotify is namelijk recentelijk (sind
 
 Een ander heel groot nadeel is dat de Spotify API Authorization nu **veel** ingewikkelder is geworden. Vroeger kon je gewoon met een "implicit grant" (links) toestemming geven/inloggen. Nu moet het via een "PKCE Authorization Flow" (rechts)
 
-<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-implicit-grant.png" width="15%">
-<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-code-flow.png" width="20%">
+<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-implicit-grant.png" width="50%">
+<img src="https://github.com/kokjp1/TechTrack/blob/main/wiki/auth-code-flow.png" width="50%">
 
 Tot slot heeft spotify nu ook ervoor gezorgd dat je "app" permanent in developer modus zit, tenzij je een groot bedrijf bent en aantoonbaar >= 250.000 gebruikers gaat krijgen. Dit houdt in dat je mensen die je app willen gebruiken/testen moet whitelisten via het developer portal. Voor dit project opzich geen probleem (eenmalig docenten/testers toevoegen in de whitelist, alleen email nodig).
  
