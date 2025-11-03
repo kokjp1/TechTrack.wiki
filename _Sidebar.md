@@ -5,6 +5,7 @@
 - [🎨 Stylesheet](stylesheet)
 - [🤔 Concepten](concepten)
 - [🧠 Concept](Concept)
+- [☑️ Feedback](feedback)
 
 ## ⚙️ Data & API
 * [💻 D3 Endpoints](D3-API-Endpoints)
