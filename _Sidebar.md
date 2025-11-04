@@ -14,6 +14,7 @@
 ## 📄 Technical Research
 * [✅ MVP](mvp)
 * [🔎 Research](research)
+* [📥 Data format](data)
 
 ## 🟨 CMD 
 * [⚫Competentie 1](competentie1)
