@@ -24,5 +24,3 @@ Information Design Tech Track 2025–26
 [GitHub ↗](https://github.com/kokjp1)
 
 ---
-
-🎧 *Sonora – een datavisualisatie die muziek niet uitlegt, maar laat voelen.*
