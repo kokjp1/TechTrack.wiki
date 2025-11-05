@@ -1,4 +1,4 @@
-## Voorbeeld van hoe spotify /me teruggeeft. 
+## Voorbeeld van hoe spotify /currently-playing teruggeeft. 
 
 [Demo Fetch JSON ↗](https://github.com/kokjp1/TechTrack/blob/main/wiki/currently-playing.json)
 
