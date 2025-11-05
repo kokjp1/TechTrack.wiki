@@ -15,6 +15,7 @@
 * [✅ MVP](mvp)
 * [🔎 Research](research)
 * [📥 Data format](data)
+* [✏️ Flow/architecture](flow)
 
 ## 🟨 CMD 
 * [⚫Competentie 1](competentie1)
