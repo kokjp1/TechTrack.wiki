@@ -1,3 +1,3 @@
 ## Flow/Architecture
 
-FOTO TOEVOEGEN
+![flow](https://github.com/kokjp1/TechTrack/blob/main/wiki/architecture.png)
