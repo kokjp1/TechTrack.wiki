@@ -1,14 +1,23 @@
 ## Spotify API endpoints:
 
-* /me/player – status van huidige speler (play/pause, track, tijd)
+### Benodigde / interessante data van de Spotify API
 
-* /me/player/currently-playing – huidige track + metadata
+> item {}
+* Popularity Score; `"popularity": 58`
+* Duration (ms) `"duration_ms": 141541`
+* Release Date `"release_date": "2022-09-15"`
 
-* /tracks/{id} – extra details (populariteit, audio features, enz.)
+> item { album {}}
+* Album Name; `"name": "Snow Strippers"`
 
-* /audio-features/{id} – dansbaarheid, energie, tempo, etc. (optioneel)
+> item { artists {}}
+* Artist API ID `"id": "6TsAG8Ve1icEC8ydeHm3C8"`
 
----
+> artists {}
+* Artist followercount `"followers": "total": 333.332`
+* Artist Popularity score`"popularity": 86`
+
+> 
 
 https://developer.spotify.com/documentation/web-api
 
