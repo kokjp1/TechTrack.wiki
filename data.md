@@ -7,3 +7,5 @@ Hier zie je een voorbeeld van alle data die spotify teruggeeft onder de "now pla
 Mijn doel is om een eigen object te maken van de current track, met alleen de data die ik nodig heb. Op deze manier kan ik gewoon een eigen data object aanroepen in mijn bestanden en hoef ik maar een keertje de data heel goed te filteren/opschonen.
 
 Idealiter ga ik zelfs aan de slag met een svelte store om het in elk bestand heel makkelijk beschikbaar te maken.
+
+Ik heb in [🎧 Spotify Endpoints ↗](Spotify-API-Endpoints) een lijst gemaakt van welke endpoints/data uit dit JSON bestand me waardevol lijken
