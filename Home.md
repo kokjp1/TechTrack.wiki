@@ -18,6 +18,9 @@ De vinyl-plaat is het visuele middelpunt van de visualisatie. Die draait mee met
 - **Svelte(kit)** | Javascript Framework om de Single Page Application (SPA) te bouwen  
 - **vibrant.js** | Gebruikt om de dominante kleur uit een album cover te halen
 
+## ⏳ Toekomstige toevoegingen
+als ik meer tijd had gehad, had ik graag ook een playlist functionaliteit erin gebouwd. De listening history zou dan de optie hebben om omgezet te kunnen worden in een playlist
+
 ## 👤 Auteur
 **James Kok**  
 Information Design Tech Track 2025–26  
