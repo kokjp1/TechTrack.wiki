@@ -13,7 +13,8 @@
 
 ## 📄 Technical Research
 * [✅ MVP](mvp)
-* [🔎 Research](research)
+* [🔎 Technische keuze 1](TK1)
+* [🔬 Technische keuze 2](TK2)
 * [📥 Data format](data)
 * [✏️ Flow/architecture](flow)
 
