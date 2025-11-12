@@ -15,6 +15,7 @@
 * [✅ MVP](mvp)
 * [🔎 Technische keuze 1](TK1)
 * [🔬 Technische keuze 2](TK2)
+* [🧪 Technische Keuze 3](TK3)
 * [📥 Data format](data)
 * [✏️ Flow/architecture](flow)
 
