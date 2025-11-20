@@ -1,4 +1,4 @@
-## Project structure Layout
+## Codebase Structuur
 
 ### 🔧 Technische onderbouwing van mijn repo-structuur
 > (Waarom mijn indeling bewuster, schoner en meer schaalbaar is dan de standaard SvelteKit indeling)
