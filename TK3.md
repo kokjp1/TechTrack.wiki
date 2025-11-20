@@ -1,4 +1,5 @@
-# Waarom ik volledige track-snapshots opsla (en niet alleen een ID)
+# Sessie liedjes bijhouden; Track Snapshots of alleen het ID 
+> Waarom ik volledige track-snapshots opsla (en niet alleen een ID)
 
 Tijdens de sessie sla ik niet alleen het `trackId` op, maar het hele trackobject zoals het op dat moment door Spotify wordt teruggegeven (titel, artiesten, album, duration, popularity, image, etc.). Functioneel en technisch is dit simpelweg de betere keuze.
 
