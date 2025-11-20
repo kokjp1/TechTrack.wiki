@@ -6,8 +6,6 @@
 
 * d3-scaleLinear – schaal van vinylgrootte op basis van populariteit
 
-* d3-color / d3-interpolateRgb – glow en gradients vanuit albumkleur
-
 * d3-shape – vormen zoals arcs of lijnen voor extra grafieken
 
 ---
