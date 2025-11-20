@@ -25,15 +25,11 @@ Componenten zijn puur visueel: ze renderen data, maar beheren het niet. Ook D3-c
 ### Wat maakt dit “beter” dan de standaard aanpak?
 
 * Routes blijven routes, geen fetch-logica, geen state-logica, geen data logica.
-
-Geen duplicate logica alles zit op een centrale plek.
-
-Mijn componenten zijn klein en doelgericht, zo min mogelijk lang regelige bestanden.
-
-De structuur schaalt automatisch mee als je extra visualisaties, endpoints of state toevoegt.
-
-SSR problemen worden voorkomen (o.a. via Onmount en if(!browser)) door deze projectstructuur
-
+* Geen duplicate logica alles zit op een centrale plek.
+* Mijn componenten zijn klein en doelgericht, zo min mogelijk lang regelige bestanden.
+* De structuur schaalt automatisch mee als je extra visualisaties, endpoints of state toevoegt.
+* SSR problemen worden voorkomen (o.a. via Onmount en if(!browser)) door deze projectstructuur
+* En tot slot; Routes blijven Routes. +page.svelte, blijft een PAGE. Je gebruik de page.svelte om de UI op te bouwen adhv componenten die reactief veranderen en uitgewisseld kunnen worden wanneer nodig.
 
 #### 🖇️ refs
 * https://dev.to/larswaechter/how-i-structure-my-rest-apis-11k4
