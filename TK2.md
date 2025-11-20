@@ -6,6 +6,6 @@ In principe kan je ook variabelen exporteren en aanpassen en javascript bestande
 
 Het voordeel van stores is dat het specifiek gemaakt is om data beschikbaar te maken voor AL je bestanden in je codebase via 1 import regel. Een ander voordeel ervan is dat de data ook heel makkelijk reactive is via $. Hierdoor is elk element dat je aangeroepen hebt via de store data altijd up-to-date en weet je zeker dat je op elke pagina altijd dezelfde data zal zien. Zodra er iets verandert in de store (bijv nieuwe/andere data) -> is dat op elke pagina die de store gebruikt ook meteen zo. En niet alleen is deze data beschikbaar, je kan ook writen/readen naar de data als je dat zou willen. Dit is handig als je de store niet gebruikt voor data doorgave, maar bijvoorbeeld om een UI state bij te houden of andere client-side dingen waar meerdere bestanden gebruik van moeten maken.
 
-https://www.reddit.com/r/sveltejs/comments/1f9ibue/in_svelte_5_when_should_we_use_stores_and_when/
-https://svelte.dev/docs/svelte/stores 
-https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Svelte_stores
+* https://www.reddit.com/r/sveltejs/comments/1f9ibue/in_svelte_5_when_should_we_use_stores_and_when/
+* https://svelte.dev/docs/svelte/stores 
+* https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Svelte_stores
