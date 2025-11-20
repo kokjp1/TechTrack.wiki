@@ -20,7 +20,7 @@
 * [🧫 Technische Keuze 4](TK4)
 * [📥 Data format](data)
 * [✏️ Flow/architecture](flow)
-
+* [👥 User test & Code Reviews](tests)
 ## 🟨 CMD 
 * [⚫Competentie 1](competentie1)
 * [⚫Competentie 2](competentie2)
