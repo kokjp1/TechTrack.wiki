@@ -1,6 +1,6 @@
 ## Svelte stores 
 
-### Wat zijn de opties om een data object project-wide toegankelijk te zijn?
+### Wat zijn de opties om een data object project-wide toegankelijk te maken?
 
 In principe kan je ook variabelen exporteren en aanpassen en javascript bestanden/modules importeren en exporteren overal maar dat is niet zo handig en update volgensmij ook niet automatisch als er iets verandert in de data. Ik kwam al redelijk snel uit op stores en ben toen gaan kijken wat je precies kon met stores / wat stores precies waren. Toen bedacht ik bij mezelf wat nou als ik mijn data allen fetch in een javascript bestand maar vervolgens direct in een store zet en die store overal ga gebruiken als ik iets van data wil ophalen (zoals een song title, coverurl of artiest). 
 
@@ -9,3 +9,4 @@ Het voordeel van stores is dat het specifiek gemaakt is om data beschikbaar te m
 * https://www.reddit.com/r/sveltejs/comments/1f9ibue/in_svelte_5_when_should_we_use_stores_and_when/
 * https://svelte.dev/docs/svelte/stores 
 * https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Svelte_stores
+
