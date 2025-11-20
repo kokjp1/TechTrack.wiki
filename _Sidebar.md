@@ -10,7 +10,7 @@
 ## ⚙️ Data, API & Code
 * [💻 D3 Endpoints](D3-API-Endpoints)
 * [🎧 Spotify Endpoints](Spotify-API-Endpoints)
-* [📏 Refactoring & Standards](refactoring-standards)
+* [📏 Refactoring & Standards](refactoring)
 
 ## 📄 Technical Research
 * [✅ MVP](mvp)
