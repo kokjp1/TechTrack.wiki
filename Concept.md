@@ -1,6 +1,6 @@
-# Finalised Concept
+# Concept (vakantiewerk)
 
-# ✍️ Waar ik aan dacht voor mijn project
+# Waar ik aan dacht voor mijn project
 
 In het midden van de visualisatie staat een vinylplaat die half afgesneden is, zodat het geheel er minimalistisch uitziet en het lijkt alsof de vinyl uit de cover komt
 
@@ -23,7 +23,7 @@ Door deze koppeling ontstaat een abstract maar herkenbaar beeld van hoe een lied
 
 ---
 
-## 📋 Waar ik verder aan dacht bij de data
+## Waar ik verder aan dacht bij de data
 
 Ik zet informatie over de track die op dat moment speelt om naar een custom vinylplaat.
 
@@ -31,7 +31,7 @@ De visualisatie blijft in sync met Spotify: telkens wanneer het nummer wisselt, 
 
 ---
 
-## 🌐 Koppeling Spotify ↔ D3 ↔ Visuele feature
+## Koppeling Spotify ↔ D3 ↔ Visuele feature
 
 | D3 Functie | Visuele feature / actie | Spotify data |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Daarnaast gebruik ik de dominante kleur van de albumcover (met `node-vibrant`) o
 
 Die glow groeit of krimpt afhankelijk van de gekozen Spotify-variabele.
 
-**🔦 Mogelijke datakoppelingen voor de glow**
+**Mogelijke datakoppelingen voor de glow**
 
 - **Aantal volgers van de artiest**
 → vertaald via `d3.scaleLinear()` zodat grote verschillen (200.000 vs 4.000.000 volgers) visueel bruikbaar blijven, misschien moet ik zelfs kijken wat d3 met logaritmische scales kan
@@ -54,7 +54,7 @@ Die glow groeit of krimpt afhankelijk van de gekozen Spotify-variabele.
 
 ---
 
-## 📖 Interactie en storytelling
+## Interactie en storytelling
 
 De visualisatie is niet bedoeld als dashboard, maar als data story.
 
@@ -66,7 +66,7 @@ Idealiter zorg ik er ook nog voor dat onderaan de visualisatie / player informat
 
 ---
 
-## 🖼️ Concept design
+## Concept design
 
 ![Vinyl mockup concept](MacBook_Pro_16__-_1.jpg)
 
@@ -74,9 +74,39 @@ Mockup van de interface. De afbeelding is alleen een design de echte visualisati
 
 ---
 
-## 🔗 Bronnen
+## Bronnen
 
 - https://d3js.org/api
 - https://developer.spotify.com/documentation/web-api
 - https://github.com/Vibrant-Colors/node-vibrant
 - https://chatgpt.com/ (ondersteuning bij conceptverduidelijking)
+
+### Optionals
+
+- radial gradient op basis van node-vibrant
+
+### Grafiek ideeën
+
+danny heeft gezegd dat hij het beter vind om 1 diepgaande interactieve grafiek te hebben, dan 3 oppervlakkige simpele grafieken. daarom vallen deze eerste 2 ideeen af, de bubble & pie chart.
+
+1. Bubble Chart
+    
+    > Een bubble chart met daarin hoe vaak de artiest afgespeeld is in de sessie. grotere bubbel = vaker afgespeeld. idealiter maak ik de kleur/fill van de bubbels de artist profile picture
+    > 
+2. Pie chart
+    
+    > Een pie chart die hierarchisch is ingedeeld op basis van hoe lang elk liedjes t.o.v. de totale sessie duur. omdat de duraties tegen elkaar afwegen hoef ik hiervoor niet een totale sessie duur uit te rekenen, want als je alle piechart elementen (liedjes) optelt, krijg je toch automatisch de totale sessie duur.
+    > 
+    
+    ---
+    
+3. genre = kleur, artiest/genre timeline https://observablehq.com/@d3/treemap/2
+    
+    > waar danny naar suggereerde wat betreft de visualisatie was dat hij het interessant zou vinden om informatie m.b.t. de genre te zien. hoe ik dit kan koppelen aan een treemap is als volgt:
+    > 
+    
+    > Ik zou kleuren kunnen koppelen aan genres, en vervolgens een “sliced” treemap (verticaal gestapeld) die alle genres van alle liedjes laat zien tijdens je sessie. Het onderste element van de treemap is het eerste liedje, het bovenste element is het laatste liedje, en alles daartussenin is chronologisch gewoon opgebouwd want de session slaat de volgorde op van liedjes. wat je dan krijgt is een soort kleurrijke barcode van muziekgenres gedurende je avond/sessie. Op basis van de genre kan je dan ook een beetje de “mood” tracken gedurende de avond
+    > 
+    
+    > **Afhankelijk van hoeveel tijd ik ga hebben** kan ik ook nog filters toevoegen aan de grafiek zelf en dat het dan niet meer van eerst→laatste liedje gaat, maar bijv op basis van langste liedje naar kortste liedje, of gekleurd op basis van artiestnaam en dan ook gesorteerd op artiestnaam. Dit leid dan tot → grootste kleur = meest beluisterde artiest.
+    > 
