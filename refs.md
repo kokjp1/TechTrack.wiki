@@ -1,5 +1,8 @@
 ## Sources
 
+* 🤖 Gemini 2, 3
+
+* 🤖 ChatGPT 5, 5.1
 
 * **https://developer.spotify.com/documentation/web-playback-sdk**
    * hoofd pagina van de web-player SDK van Spotify
