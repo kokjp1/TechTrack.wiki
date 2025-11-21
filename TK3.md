@@ -26,7 +26,7 @@ Spotify-data is niet statisch. Dingen veranderen constant:
 
 Door een snapshot op het moment van luisteren op te slaan, blijft de sessie correct en historisch juist.
 
-### 3. Werkt ook bij expired tokens of offline
+### 3. Werkt ook bij expired tokens
 
 Als tijdens de recap de token is verlopen, kan je met alleen IDs niks meer ophalen.
 Met snapshots blijft alle data direct beschikbaar, zonder afhankelijkheid van Spotify.
