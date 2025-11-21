@@ -24,7 +24,6 @@ Componenten zijn puur visueel: ze renderen data, maar beheren het niet. Ook D3-c
 
 ### Wat maakt dit “beter” dan de standaard aanpak?
 
-* Routes blijven routes, geen fetch-logica, geen state-logica, geen data logica.
 * Geen duplicate logica alles zit op een centrale plek.
 * Mijn componenten zijn klein en doelgericht, zo min mogelijk lang regelige bestanden.
 * De structuur schaalt automatisch mee als je extra visualisaties, endpoints of state toevoegt.
