@@ -1,5 +1,4 @@
-# Concept (vakantiewerk)
-
+# Concept
 # Waar ik aan dacht voor mijn project
 
 In het midden van de visualisatie staat een vinylplaat die half afgesneden is, zodat het geheel er minimalistisch uitziet en het lijkt alsof de vinyl uit de cover komt
