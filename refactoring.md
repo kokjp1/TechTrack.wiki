@@ -1,4 +1,4 @@
-# Code Standards
+# 📐 Code Standards
 
 ## Function conventions
 - Ik heb ervoor gekozen om toch voor arrow functions en named functions te gaan. De reden hiervoor is dat arrow functions soms verplicht zijn (d3) en ook overzichtelijker als ze in een andere functie zitten. Overigens voor grote top-level functies vind ik named functions veel overzichtelijker
@@ -9,7 +9,7 @@
 ## Component conventions
 -  De component conventions leg ik uit in [🔍TK1](TK1) omdat ik daar onderzoek naar heb gedaan.
 
-# Geavanceerde code
+# 🧑‍🔬 Geavanceerde code
 Hieronder zal ik een aantal "geavanceerde" javascript/svelte dingen uitleggen die ik gebruikt heb. De reden dat ik deze geavanceerde methoden gebruik is als volgt; 
 - AI gebruikt graag "efficiente code". Als ik AI vraag om ergens naar te kijken en hij reageert met code die ternary operators of $: gebruikt, wie ben ik dan om de code omslachtiger en minder efficient te maken puur omdat ik het niet begrijp. Ik kies er daarom voor om deze code en principes te begrijpen i.p.v. te vervangen voor iets omslachtigers.
 
