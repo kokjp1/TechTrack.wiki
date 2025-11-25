@@ -1,6 +1,15 @@
 # Code Standards
 
-### Geavanceerde code
+## Function conventions
+- Ik heb ervoor gekozen om toch voor arrow functions en named functions te gaan. De reden hiervoor is dat arrow functions soms verplicht zijn (d3) en ook overzichtelijker als ze in een andere functie zitten. Overigens voor grote top-level functies vind ik named functions veel overzichtelijker
+
+## Comment conventions
+- Ik schrijf bij ingewikkelde code/functies een enkelzinnige uitleg en bij secties / grote delen van bestanden headers om te laten zien waar bepaalde code begint en eindigt
+
+## Component conventions
+-  De component conventions leg ik uit in [TK2](TK2) omdat ik daar onderzoek naar heb gedaan.
+
+## Geavanceerde code
 Hieronder zal ik een aantal "geavanceerde" javascript/svelte dingen uitleggen die ik gebruikt heb. De reden dat ik deze geavanceerde methoden gebruik is als volgt; 
 - AI gebruikt graag "efficiente code". Als ik AI vraag om ergens naar te kijken en hij reageert met code die ternary operators of $: gebruikt, wie ben ik dan om de code omslachtiger en minder efficient te maken puur omdat ik het niet begrijp. Ik kies er daarom voor om deze code en principes te begrijpen i.p.v. te vervangen voor iets omslachtigers.
 
@@ -76,5 +85,3 @@ Aan de hand van een variabele "currentSong.vibrantAlbumColor" (die een kleurcode
 - https://svelte.dev/playground/bb42c17d585b4236824e1d5e48fe92b5?version=5.44.0
 - https://svelte.dev/playground/4b1c649bc75f44eb9142dadc0322eccd?version=5.44.0
 - https://www.reddit.com/r/sveltejs/comments/15ggm9v/how_best_to_use_js_variables_within_css/
-
-# Refactoring 
