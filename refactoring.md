@@ -7,7 +7,7 @@
 - Ik schrijf bij ingewikkelde code/functies een enkelzinnige uitleg en bij secties / grote delen van bestanden headers om te laten zien waar bepaalde code begint en eindigt
 
 ## Component conventions
--  De component conventions leg ik uit in [TK1](TK1) omdat ik daar onderzoek naar heb gedaan.
+-  De component conventions leg ik uit in [🔍TK1](TK1) omdat ik daar onderzoek naar heb gedaan.
 
 ## Geavanceerde code
 Hieronder zal ik een aantal "geavanceerde" javascript/svelte dingen uitleggen die ik gebruikt heb. De reden dat ik deze geavanceerde methoden gebruik is als volgt; 
